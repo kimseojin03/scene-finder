@@ -1,0 +1,16 @@
+# API 키
+settings.txt
+.env
+
+# 실행하면 생기는 파일
+.venv/
+__pycache__/
+scenefinder.db*
+
+# 직접 등록한 영화와 썸네일 (기본 영화 두 편만 올린다)
+films/*
+!films/bunny.mp4
+!films/dream.mp4
+thumbs/*
+!thumbs/bunny-*.jpg
+!thumbs/dream-*.jpg

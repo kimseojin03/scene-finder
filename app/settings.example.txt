@@ -1,0 +1,3 @@
+# 이 파일을 settings.txt로 복사한 뒤 = 뒤에 Gemini API 키를 넣으세요. settings.txt는 GitHub에 올리지 않습니다.
+GEMINI_API_KEY=
+GEMINI_MODEL=gemini-3.8-flash
